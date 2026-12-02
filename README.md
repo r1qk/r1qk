@@ -12,7 +12,7 @@ Atualmente, estou cursando Ciência da Computação na FIAP (Faculdade de Inform
 🖥️ Curso: Ciência da Computação (Início: 02/2025 | Conclusão: 12/2028).  
 📩 Contato: riquelmesmatamoh@gmail.com  
 
-### Projetos
+## Projetos
 Indicadores de Segurança Pública: https://github.com/r1qk/DSA-analiseSP  
 Gerenciador de Senhas: https://github.com/r1qk/Password-Manager  
 Projeto Interativo em Power BI: https://github.com/r1qk/POWER-BI---Projeto-interativo  
