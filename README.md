@@ -1,4 +1,4 @@
-# Olá! 👋 Seja bem-vindo(a) ao meu perfil do GitHub!
+# Olá! 👋 Seja bem-vindo(a) ao meu portfólio!
 ## Meu nome é Riquelme Santos
 
 Minha trajetória na área de tecnologia começou em 2021, ainda durante o período escolar. Na época, participei de atividades extracurriculares de robótica educacional, utilizando os kits EV3 e NXT da LEGO Mindstorms, e conquistei algumas premiações em torneios locais!
